@@ -1,0 +1,19 @@
+body {
+    background-image: url(/winter.jpeg);
+}
+.timer {
+    font: 20px Arial, sans-serif;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 30px;
+}
+.item {
+    display: inline-block;
+    padding: 15px;
+    background: rgb(83, 179, 192);
+    border-radius: 16px;
+    min-width: 80px;
+}
